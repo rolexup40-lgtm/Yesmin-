@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Yasmin AI</string>
+    <string name="a11y_label">Yasmin AI Screen Automation</string>
+    <string name="a11y_desc">Optional. Lets Yasmin tap, scroll, type and press Back only when you give a command, and only while Screen Automation is ON in the app. Yasmin does not read, record or send your screen content.</string>
+</resources>
